@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1778085882 source:c:\users\jales souza\desktop\tecnologia da informação - bti - imd - ufrn\3° xxxxxxx período - 2026.1\imd0030 - linguagem de programação i\atividades avaliativas\projeto i\jales_projetoastronauta\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	"agencia.h"
+
+1778085863 c:\users\jales souza\desktop\tecnologia da informação - bti - imd - ufrn\3° xxxxxxx período - 2026.1\imd0030 - linguagem de programação i\atividades avaliativas\projeto i\jales_projetoastronauta\agencia.h
+	<string>
+	<vector>
+
+1778086372 source:c:\users\jales souza\desktop\tecnologia da informação - bti - imd - ufrn\3° xxxxxxx período - 2026.1\imd0030 - linguagem de programação i\atividades avaliativas\projeto i\jales_projetoastronauta\agencia.cpp
+	"agencia.h"
+	<iostream>
+
